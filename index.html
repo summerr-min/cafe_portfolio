@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>로스터리 카페 | 브랜드 포트폴리오</title>
+    <meta
+      name="description"
+      content="아틀리에 모멘트의 메뉴, 싱글 오리진 원두, 로스팅 과정을 소개합니다."
+    />
+    <link rel="icon" type="image/png" href="images/icons/logo.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a href="#hero" class="logo" aria-label="ATELIER MOMENT 홈">
+          <img src="images/icons/logo.png" alt="ATELIER MOMENT" />
+        </a>
+        <button
+          class="hamburger"
+          type="button"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+        >
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+        <nav class="nav-menu">
+          <ul>
+            <li><a href="#story">Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#beans">Beans</a></li>
+            <li><a href="#process">Process</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero-section">
+        <img
+          src="images/banner.png"
+          alt="아침 햇살이 드는 아틀리에 모멘트 로스터리"
+          class="hero-bg-img"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>완벽한 '쉼'을 위한 우리만의 약속</h1>
+          <p>빛과 그림자가 빚어낸, 가장 완벽한 비율의 한 잔.</p>
+        </div>
+      </section>
+
+      <section id="story" class="section">
+        <div class="container text-center">
+          <h2>Our Story</h2>
+          <p>
+            바쁜 도시의 소음에서 벗어나, 온전히 당신과 커피에 집중하는 시간을
+            위해.<br />매일 당신만의 순간을 로스팅합니다.
+          </p>
+        </div>
+      </section>
+      <section id="menu" class="section">
+        <div class="container">
+          <h2 class="text-center font-eng">Our Menu</h2>
+
+          <div class="tab-buttons">
+            <button class="tab-btn active" type="button" data-filter="all">
+              All
+            </button>
+            <button class="tab-btn" type="button" data-filter="espresso">
+              Espresso
+            </button>
+            <button class="tab-btn" type="button" data-filter="milk">
+              Milk
+            </button>
+          </div>
+
+          <div class="menu-grid">
+            <div class="menu-item" data-category="espresso">
+              <h3>에스프레소 Espresso</h3>
+              <p>
+                아틀리에 모멘트만의 다크 초콜릿 풍미가 가득한 시그니처
+                에스프레소
+              </p>
+              <span class="price">4,500</span>
+            </div>
+            <div class="menu-item" data-category="espresso">
+              <h3>아메리카노 Americano</h3>
+              <p>묵직한 바디감과 깔끔한 피니시를 자랑하는 데일리 커피</p>
+              <span class="price">5,000</span>
+            </div>
+            <div class="menu-item" data-category="milk">
+              <h3>카페 라떼 Café Latte</h3>
+              <p>고소한 원두와 부드러운 우유의 완벽한 밸런스</p>
+              <span class="price">5,500</span>
+            </div>
+            <div class="menu-item" data-category="milk">
+              <h3>플랫 화이트 Flat White</h3>
+              <p>에스프레소의 진한 맛을 더욱 깊게 느낄 수 있는 호주식 라떼</p>
+              <span class="price">5,500</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="beans" class="section bg-light">
+        <div class="container">
+          <h2 class="text-center">Single Origin</h2>
+          <div class="grid-container cards">
+            <article class="card">
+              <div class="card-img">
+                <img
+                  src="images/single_origin/ethiopia_yirgacheffe.png"
+                  alt="에티오피아 싱글 오리진 원두 패키지와 커피잔"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-text">
+                <h3>Ethiopia Yirgacheffe</h3>
+                <p>화사한 꽃향기와 기분 좋은 산미</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img">
+                <img
+                  src="images/single_origin/colombia_supremo.png"
+                  alt="콜롬비아 싱글 오리진 원두 패키지와 커피잔"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-text">
+                <h3>Colombia Supremo</h3>
+                <p>부드러운 바디감과 고소한 단맛</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-img">
+                <img
+                  src="images/single_origin/guatemala_antigua.png"
+                  alt="과테말라 싱글 오리진 원두 패키지와 커피잔"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-text">
+                <h3>Guatemala Antigua</h3>
+                <p>스모키한 향과 다크 초콜릿의 풍미</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section bg-light">
+        <div class="container">
+          <h2 class="text-center">Roasting Process</h2>
+          <div class="flex-container timeline">
+            <div class="step">
+              <div class="icon">1</div>
+              <h3>생두 선별 (Hand-pick)</h3>
+              <p>
+                결점두를 일일이 골라내어 깔끔하고 균일한 맛의 기초를 다집니다.
+              </p>
+            </div>
+            <div class="step">
+              <div class="icon">2</div>
+              <h3>로스팅 (Roasting)</h3>
+              <p>
+                온도와 시간을 정밀하게 통제하여 원두 고유의 캐릭터를 깨웁니다.
+              </p>
+            </div>
+            <div class="step">
+              <div class="icon">3</div>
+              <h3>커핑 &amp; 테이스팅 (Cupping)</h3>
+              <p>
+                매 배치마다 엄격한 맛 테스트를 거쳐 품질의 일관성을 유지합니다.
+              </p>
+            </div>
+            <div class="step">
+              <div class="icon">4</div>
+              <h3>디개싱 (Degassing)</h3>
+              <p>
+                최적의 풍미를 발현하기 위해 적절한 숙성 기간을 거친 후
+                제공합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <p class="footer-kicker">ATELIER MOMENT</p>
+          <h2>좋은 커피가 머무는<br />당신만의 순간.</h2>
+        </div>
+
+        <div class="contact-info">
+          <h3>Visit &amp; Contact</h3>
+          <address>
+            <p>서울시 강남구 테헤란로 123</p>
+            <a href="mailto:hello@cafe.com">hello@cafe.com</a>
+          </address>
+        </div>
+
+        <div class="newsletter">
+          <h3>Newsletter</h3>
+          <p>새로운 원두와 로스팅 소식을 가장 먼저 전해드려요.</p>
+          <form class="newsletter-form">
+            <label class="sr-only" for="newsletter-email">이메일</label>
+            <input
+              id="newsletter-email"
+              type="email"
+              placeholder="이메일 주소"
+              autocomplete="email"
+              required
+            />
+            <button type="submit" aria-label="뉴스레터 구독">구독</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Atelier Moment. All rights reserved.</p>
+        <div class="sns-links" aria-label="소셜 미디어">
+          <a href="#">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="#">Facebook <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
